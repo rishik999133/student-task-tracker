@@ -1,3 +1,4 @@
 1. Learn Git basics
 2. Learn GitHub basics
 3. Practice Git commands
+4. Understand Git branches
