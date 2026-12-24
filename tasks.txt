@@ -4,4 +4,3 @@
 4. Understand Git branches
 5. Push again after uploading your project in github
 6.this is task6
-7.this will be reverted
